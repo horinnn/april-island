@@ -1,5 +1,24 @@
-/* 作品卡片正文：保留分段与列表换行 */
+/* 作品卡片正文：保留分段与列表换行，放宽行距与留白 */
+.screening-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
 .screening-copy > p {
   white-space: pre-line;
-  line-height: 1.75;
+  line-height: 1.85;
+  margin: 0;
+}
+.screening-copy h3 {
+  margin: 2px 0 0;
+}
+.screening-copy .tiny-label {
+  margin-bottom: 2px;
+}
+.choice-strip {
+  gap: 6px;
+}
+.choice-strip button {
+  padding: 8px 6px;
+  line-height: 1.5;
 }
