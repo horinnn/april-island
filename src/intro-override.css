@@ -1,0 +1,5 @@
+/* 作品卡片正文：保留分段与列表换行 */
+.screening-copy > p {
+  white-space: pre-line;
+  line-height: 1.75;
+}
